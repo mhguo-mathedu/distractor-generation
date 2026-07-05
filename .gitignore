@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Training outputs
+t5-distractor-race/
+t5-distractor-race-final/
+logs/
+wheels/
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Large / local files
+*.whl
+*.pt
+*.bin
+*.safetensors

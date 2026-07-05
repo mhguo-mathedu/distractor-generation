@@ -1,0 +1,11 @@
+{
+  "python.defaultInterpreterPath": "D:/anaconda3/envs/nlp_env/python.exe",
+  "python.terminal.activateEnvironment": false,
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "args": ["-NoProfile"]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
+}
