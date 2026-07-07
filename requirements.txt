@@ -1,11 +1,8 @@
-torch==2.5.1
-torchvision==0.20.1
-torchaudio==2.5.1
 transformers==4.45.2
 datasets
 accelerate
 evaluate
-sentencepiece
-nltk
-absl-py
 rouge_score
+sentencepiece
+protobuf
+huggingface_hub

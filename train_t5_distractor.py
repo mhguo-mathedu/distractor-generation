@@ -6,8 +6,8 @@ T5 微调脚本：在 RACE 数据集上生成阅读理解干扰项(Distractors)
 原为 Jupyter Notebook, 已转换为纯 Python 脚本。
 
 使用前请安装依赖：
-    pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu118
-    pip install transformers==4.45.2 datasets accelerate evaluate rouge_score
+    pip install -r requirements.txt
+    # 或手动：pip install transformers==4.45.2 datasets accelerate evaluate rouge_score sentencepiece
 """
 
 import os
